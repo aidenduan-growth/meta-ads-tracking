@@ -12,8 +12,8 @@
 
 | 课 | 主题 | 要学会的判断 |
 | --- | --- | --- |
-| 01 | 一笔付款，两个报告者 | 区分收款次数与报告次数 |
-| 02 | 三种线索，三个问题 | UTM、fbc、fbp 各回答什么，动态参数与隐私边界 |
+| 01 | 一笔付款，两个报告者 | 区分收款次数与报告次数，比较服务端接入方式 |
+| 02 | 三种线索，三个问题 | UTM、fbc、fbp 各回答什么，动态参数、同意管理与浏览器存储限制 |
 | 03 | 换设备之后 | 邮箱覆盖率不等于匹配率，参数规范化与哈希对照表 |
 | 04 | 如何读 EMQ | 评分不是百分比 |
 | 05 | 两个覆盖率为什么差很远 | 数量比超过 100% 仍可能漏单 |
@@ -56,6 +56,7 @@ git clone https://github.com/aidenduan-growth/meta-ads-tracking.git ~/.codex/ski
 | [references/answers.md](references/answers.md) | 参考答案、合格回答要点与迁移追问 |
 | [references/review.md](references/review.md) | 脱敏截图与汇总表的带读方法 |
 | [agents/openai.yaml](agents/openai.yaml) | Codex 界面配置，其他客户端可忽略 |
+| [LICENSE](LICENSE) | MIT 许可证 |
 
 本仓库根目录是一个 [Agent Skills](https://agentskills.io/specification) 标准目录包。
 
