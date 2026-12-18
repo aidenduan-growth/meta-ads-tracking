@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Ads 数据追踪课"
+  short_description: "从一笔订单学会 Pixel、CAPI、事件匹配、去重与广告归因"
+  default_prompt: "用 $meta-ads-tracking 带我从一笔订单开始学习，每次只问一道题。"
